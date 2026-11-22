@@ -1,3 +1,5 @@
+// Token Radar — authored entry by @moonrise (moonrise-builds) for the make.fun token-radar-01 bounty.
+// Model "radar-2" lives in lib/model.ts: category-calibrated implied values over the sealed snapshot.
 // A working token-radar-01 entry (Node 22, standard library only).
 //
 // The program reads the sealed snapshot from /input/snapshot.json (or --input <file|dir>), scores every
